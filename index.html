@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to do list</title>
+    <link rel="stylesheet"href="to do list.css">
+</head>
+<style>
+    
+*{
+    padding: 0;
+    margin:0;
+}
+.container{
+    margin: auto;
+     justify-content: center;
+    width: 420px;
+    
+     padding: 25px;
+   border-radius:12px ;
+   background:  pink;
+   box-shadow: 0 10px 30px rgb(231, 116, 133,1);
+}
+.input-box{
+    display: flex;
+    
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.input-box input{
+    padding:12px 15px;
+    border-radius: 5px;
+    border: size 2px solid #ddd;
+    flex: 1;
+}
+.input-box button{
+    padding: 12px 20px;
+    background: hotpink;
+    color:#fff;
+    border:none;
+    border-radius: 8px; 
+    cursor: pointer;
+
+}
+ 
+.task-list li{
+    display:flex;
+    align-items: center;
+    padding: 10px 15px;
+    border:1px solid#eee;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    background: #fafafa;
+justify-content: space-between;
+}
+.task-list li .checked span{
+    text-decoration: line-through;
+    color: #888;
+}
+.task-list input[type="checkbox"]{
+    width: 18px;
+    height:18px;
+    accent-color: #22c55e;
+    cursor: pointer;
+}
+
+.pending{
+    background: #e8ddff;
+    color:plum
+    
+}
+.done{
+    background: #d9f7e5;
+    color: green;
+}
+.done-task{
+    text-decoration: line-through;
+    color: gray;
+}
+.footer{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+</style>
+<body>
+    <div class="container">
+        <h1> My To-Do List <i class="icon"></i></h1>
+        <div class="input-box"> 
+            <input type="text"placeholder="Add a new task......">
+            <button>Add</button>
+        </div>
+       <ul class="task-list">
+        <li>
+            <input type="checkbox">
+            <span class="task-name"> Learn HTML and CSS </span>
+            <span class="status pending">Pending..</span>
+            
+        </li>
+        <li class="task-list">
+            <input type="checkbox"checked>
+            <span class="task-name done-task">Drink water</span>
+            <span class="status done">Done</span>
+        </li>
+         <li class="task-list">
+            <input type="checkbox">
+            <span class="task-name ">Read a Book</span>
+            <span class="status pending">Pending..</span>
+        </li>
+       </ul>
+       <div class="footer">
+        <span>0 / 0 task Complete</span>
+        <a href="#"class="clear">Clear All</a>
+       </div>
+ </div>
+</body>
+    </html>
